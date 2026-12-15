@@ -13,8 +13,5 @@ tooling and measurement needed to evaluate both.
 - **[ZEROSAIL](https://github.com/Benthic-Systems/ZEROSAIL)** — a fan
   research project about running FGO (Fate/Grand Order) on a PC.
   Project site: <https://benthic-systems.github.io/ZEROSAIL/>
-- **[Digitalis / Serein](https://github.com/Benthic-Systems/serein)** —
-  research on ARM64-to-x86_64 translation; the Serein fork carries the
-  Digitalis optimizer integration.
 
 See the repositories below for current work.
