@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/benthic-systems-horizontal-two-line-on-ink.png" alt="Benthic Systems mark and wordmark" width="660">
-</p>
-
 # Benthic Systems
 
 Benthic Systems is an independent research organization. Our work covers
@@ -10,7 +6,7 @@ tooling and measurement needed to evaluate both.
 
 ## Projects
 
-- **[ZEROSAIL](https://github.com/Benthic-Systems/ZEROSAIL)** — a fan
+- **[ZEROSAIL](https://github.com/Benthic-Systems/ZEROSAIL)**: a fan
   research project about running FGO (Fate/Grand Order) on a PC.
   Project site: <https://benthic-systems.github.io/ZEROSAIL/>
 
