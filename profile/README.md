@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/benthic-systems-horizontal-on-ink-880.png" alt="Benthic Systems twin-arc mark and wordmark" width="660">
+  <img src="assets/benthic-systems-horizontal-two-line-on-ink.png" alt="Benthic Systems mark and wordmark" width="660">
 </p>
 
 # Benthic Systems
