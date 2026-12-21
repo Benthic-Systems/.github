@@ -1,46 +1,47 @@
 # Benthic Systems
 
-An independent research and development initiative exploring the technology behind video games.
+*Game related research and development*
 
-Benthic Systems began with an appreciation for games, their artwork, and the systems that bring their worlds to life. Our work extends that appreciation into technical research, software development, and experimentation.
+Benthic Systems was founded out of a love for games and the technology used to create them. We then take this interest and conduct our own research and develop tools to further explore such technologies.
 
-## Our Approach
+- **Explore:** We examine technologies used in games that we like.
+- **Understand:** We analyse the technologies and methodologies used within games.
+- **Reproduce:** We produce and test our own versions of these technologies.
+- **Enhance:** We look for ways to improve functionality and enhance both accuracy and ease-of-use.
 
-We study existing technologies, investigate how they work, and develop independent implementations to explore their capabilities and limitations.
+### Innovate
 
-- **Explore** — Discover the technology behind games that inspire us.
-- **Understand** — Investigate underlying formats, systems, and design decisions.
-- **Reproduce** — Develop and validate independent implementations.
-- **Improve** — Identify opportunities for greater accuracy, performance, and accessibility.
-- **Innovate** — Explore capabilities beyond those offered by existing solutions.
+We explore additional functionality which may exceed that provided by existing technologies.
 
-Existing technology serves as a reference point, not a limit.
+### Reference only
 
-## Areas of Research
+Whilst existing technologies provide useful information, they do not constrain our investigations.
 
-- Computer graphics and rendering
-- Game asset formats and reverse engineering
-- Animation and character visualization
-- Emulation and performance optimization
-- Digital preservation and interactive archives
-- Software tools and computational systems
+## Research topics
 
-## Principles
+- Computer graphics
+- Game data and reverse engineering
+- Animation and characters
+- Emulation and optimisation
+- Archiving and access
+- Tools and computing
 
-**Evidence over assumptions.** Research findings should be supported by reproducible experiments, documented observations, and measurable results.
+## Guiding principles
 
-**Understanding before implementation.** We seek to understand the systems we work with rather than treating them as black boxes.
+**Based on fact.** Research is underpinned by tests, observations and results.
 
-**Respect for art and its creators.** We believe that the artwork, craftsmanship, and creative decisions behind video games deserve recognition and preservation. Our tools are intended to help people explore, understand, and appreciate these original works.
+**Know before you do.** We aim to understand the technologies we analyse – rather than simply using them ‘as is’.
 
-**Against AI-generated artwork.** Benthic Systems does not support the use of generative AI as a substitute for human artistic creation. We value the work of artists and oppose the replacement of their creative contributions with generated imagery. Our artwork exploration and preservation projects prioritize authentic, original game assets.
+**Honouring games and game makers.** We recognise and wish to maintain the legacy of the artistic and other work produced by game makers. Our tools assist users to examine, analyse and recognise this valuable material.
 
-**Accessibility by design.** Where practical, our tools prioritize local processing, accessible interfaces, and minimal dependencies.
+**Not AI art.** Benthic Systems does not advocate the use of artificial intelligence to generate art in place of human artists. We recognise and support the skills and efforts of game artists and do not favour replacing their work with computer-generated images. Our game-related art analysis and archiving work centres on real and original game material.
 
-**Continuous exploration.** A working implementation is not necessarily the end of a project. It is an opportunity to investigate what can be improved and what else is possible.
+**Localised and open.** Where possible we favour tools which operate locally and provide user-friendly functionality without requiring external resources.
 
-## Independence
+**Further investigation.** Even where we successfully produce working tools, further work may be undertaken to assess areas for enhancement and to investigate further possibilities.
 
-Benthic Systems is an independent, unofficial initiative and is not affiliated with the developers, publishers, or rights holders of the games referenced in its projects.
+## Independent
 
-All referenced games, characters, and associated intellectual property belong to their respective owners.
+Benthic Systems is independent and has no links with the makers and/or copyright holders of any games mentioned in connection with our work.
+
+Games, characters and other intellectual property referred to in this site remain the property of their respective owners.
